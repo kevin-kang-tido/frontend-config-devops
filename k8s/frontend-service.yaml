@@ -1,0 +1,15 @@
+# NodePort = reachable from outside on <any-node-ip>:30080
+# NGINX on the tools server forwards https://app.example.com to this port.
+apiVersion: v1
+kind: Service
+metadata:
+  name: frontend
+  namespace: final-project
+spec:
+  type: NodePort
+  selector:
+    app: frontend
+  ports:
+    - port: 3000
+      targetPort: 3000
+      nodePort: 30080
