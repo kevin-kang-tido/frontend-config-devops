@@ -19,9 +19,9 @@ pipeline {
 
     environment {
         APP_NAME    = 'frontend'
-        REGISTRY    = 'registry.example.com'
+        REGISTRY    = '34.55.173.61:8082'
         MANIFEST    = 'k8s/frontend-deployment.yaml'
-        CONFIG_REPO = 'github.com/kevin-kang-tido/frontend-config.git'
+        CONFIG_REPO = 'github.com/kevin-kang-tido/frontend-config-devops.git'
         BRANCH      = 'main'
     }
 
@@ -44,7 +44,7 @@ pipeline {
 
         stage('Update Image Tag') {
             steps {
-                // registry.example.com/frontend:1.0.5  ->  registry.example.com/frontend:<IMAGE_TAG>
+                // 34.55.173.61:8082/frontend:1.0.5  ->  34.55.173.61:8082/frontend:<IMAGE_TAG>
                 sh '''
                     sed -i -E "s#(image: ${REGISTRY}/${APP_NAME}):.*#\\1:${IMAGE_TAG}#" "$MANIFEST"
                     echo "----- new image line -----"

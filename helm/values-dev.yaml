@@ -3,7 +3,7 @@ name: frontend
 replicaCount: 1
 
 image:
-  repository: registry.example.com/frontend
+  repository: 34.55.173.61:8082/frontend
   tag: "1.0.1"
 
 containerPort: 3000

@@ -1,5 +1,5 @@
 # NodePort = reachable from outside on <any-node-ip>:30080
-# NGINX on the tools server forwards https://app.example.com to this port.
+# No domain in this demo: open http://<worker-external-ip>:30080 in the browser.
 apiVersion: v1
 kind: Service
 metadata:
