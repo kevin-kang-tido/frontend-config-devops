@@ -23,6 +23,9 @@ pipeline {
         MANIFEST    = 'k8s/frontend-deployment.yaml'
         CONFIG_REPO = 'github.com/kevin-kang-tido/frontend-config-devops.git'
         BRANCH      = 'main'
+        // Copy the parameter into a real environment variable so the sh steps always see it
+        // (on the very first run of a new parameterized job the shell did not get it)
+        IMAGE_TAG   = "${params.IMAGE_TAG}"
     }
 
     stages {
