@@ -20,7 +20,7 @@ spec:
       containers:
         - name: frontend
           # The config pipeline in Jenkins replaces the tag below on every build
-          image: 34.55.173.61:8082/frontend:1.0.6
+          image: 34.55.173.61:8082/frontend:1.0.7
           ports:
             - containerPort: 3000
           envFrom:
