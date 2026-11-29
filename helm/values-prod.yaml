@@ -5,7 +5,7 @@ replicaCount: 2
 
 image:
   repository: 34.55.173.61:8082/frontend
-  tag: "1.0.3"
+  tag: "1.0.4"
 
 containerPort: 3000
 service:
